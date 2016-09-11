@@ -6,11 +6,18 @@ open design for convert  waveblaster daughter board to external midi
 ### Waveblaster compatible daughter board
 ### Power supply 
 ### USB to MIDI adapter
-### PCB board for wiring all component together
+
+### PCB board for wiring all component togethers
 
 ## Reference
+### general 
 * https://forums.dearhoney.idv.tw/viewtopic.php?f=1&t=54984
 * https://www.pjrc.com/teensy/td_libs_MIDI.html
+
+### power supply
+
+### wavebalster pin out
+* spdif out
 
 ### spdif out
 * http://www.ne.jp/asahi/fa/efu/sc88p/sc88p.html
