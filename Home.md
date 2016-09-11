@@ -5,8 +5,6 @@ open design for convert  waveblaster daughter board to external midi
 ## Requirement
 ### Waveblaster compatible daughter board
 ### Power supply 
-*  +-12v
-*  +5v
 ### USB to MIDI adapter
 ### PCB board for wiring all component together
 
