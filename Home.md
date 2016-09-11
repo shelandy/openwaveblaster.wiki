@@ -1,6 +1,6 @@
 Welcome to the open waveblaster wiki!
 
-open design for convert  waveblaster daughter board to external midi 
+open design for convert [waveblaster](https://en.wikipedia.org/wiki/Creative_Wave_Blaster) daughter board to external midi 
 
 ## Requirement
 ### Waveblaster compatible daughter board
@@ -18,6 +18,9 @@ open design for convert  waveblaster daughter board to external midi
 
 ### wavebalster pin out
 * spdif out
+
+### USB to MIDI 
+* http://www.nutsvolts.com/media-files/215/MIDI-NATOR.zip
 
 ### spdif out
 * http://www.ne.jp/asahi/fa/efu/sc88p/sc88p.html
