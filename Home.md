@@ -4,12 +4,13 @@ open design for convert [waveblaster](https://en.wikipedia.org/wiki/Creative_Wav
 
 # Hardware Requirement
 ## Waveblaster compatible daughter board
-SCB-55 or 
-DB60XG
+Roland SCB-55 or 
+Yamaha DB60XG (or NEC)
 
 ## Power supply 
 5v
 +-12V 
+3.7~4.2v (18650) *3 =11.1~12.6V
 ### USB to MIDI adapter
 e.g. http://www.esi-audio.com/products/midimate/
 
