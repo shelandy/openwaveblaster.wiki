@@ -32,14 +32,15 @@ e.g. http://www.esi-audio.com/products/midimate/
 
 ### USB to MIDI 
 * Using Arduino [MIDI] (https://github.com/FortySevenEffects/arduino_midi_library/) or similar AVR chips
-* [Robert Lang's The Midi-Nator](http://www.nutsvolts.com/media-files/215/MIDI-NATOR.zip)
-* http://www.amazon.com/Input-Output-Cable-Converter-Notebook/dp/B001HPL8B2/ref=sr_1_3?ie=UTF8&s=miscellaneous&qid=1259723275&sr=8-3
+* Robert Lang's The [Midi-Nator](http://www.nutsvolts.com/media-files/215/MIDI-NATOR.zip)
+* off the shelf SB MIDI Input Output Cable , [such as] (http://www.amazon.com/Input-Output-Cable-Converter-Notebook/dp/B001HPL8B2/ref=sr_1_3?ie=UTF8&s=miscellaneous&qid=1259723275&sr=8-3)
 
 ### i2S
+*  off the shelf PCM5102 DAC Decoder I2S Player Board ~$7.91 on ebay 
+or [Pimoroni pHAT DAC] (https://www.adafruit.com/product/30160) for Raspberry Pi Zero 
 * testing via raspberry Pi
 * TDA1543A
-* PCM5102 DAC Decoder I2S Player Board ~$7.91 on ebay 
-or [Pimoroni pHAT DAC for Raspberry Pi Zero] (https://www.adafruit.com/product/30160)
+
 ### spdif out
 * [http://www.ne.jp/asahi/fa/efu/sc88p/sc88p.html](http://web.archive.org/web/20090206030813/http://www.ne.jp/asahi/fa/efu/sc88p/sc88p.html)
 * [http://www.yk.rim.or.jp/~okkun/dtm/sc_kai/index.html](http://web.archive.org/web/20081012131906/http://www.yk.rim.or.jp/~okkun/dtm/sc_kai/index.html)
