@@ -6,7 +6,7 @@ open design for convert [waveblaster](https://en.wikipedia.org/wiki/Creative_Wav
 ## Waveblaster compatible daughter board
 * Roland SCB-55 or 
 * Yamaha DB60XG (or NEC)
-
+* Korg (or Topwave 32)
 ## Power supply 
 5v
 +-12V 
