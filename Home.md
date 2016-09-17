@@ -7,10 +7,12 @@ open design for convert [waveblaster](https://en.wikipedia.org/wiki/Creative_Wav
 * Roland SCB-55 or 
 * Yamaha DB60XG (or NEC)
 * Korg (or Topwave 32)
+
 ## Power supply 
 5v
 +-12V 
 3.7~4.2v (18650) *3 =11.1~12.6V
+
 ### USB to MIDI adapter
 e.g. http://www.esi-audio.com/products/midimate/
 
@@ -21,6 +23,7 @@ e.g. http://www.esi-audio.com/products/midimate/
 * LED
 
 # Reference
+
 ## general 
 * https://forums.dearhoney.idv.tw/viewtopic.php?f=1&t=54984
 * https://www.pjrc.com/teensy/td_libs_MIDI.html
@@ -42,7 +45,7 @@ or [Pimoroni pHAT DAC] (https://www.adafruit.com/product/30160) for Raspberry Pi
 * TDA1543A
 
 ### spdif out
-* [http://www.ne.jp/asahi/fa/efu/sc88p/sc88p.html](http://web.archive.org/web/20090206030813/http://www.ne.jp/asahi/fa/efu/sc88p/sc88p.html)
-* [http://www.yk.rim.or.jp/~okkun/dtm/sc_kai/index.html](http://web.archive.org/web/20081012131906/http://www.yk.rim.or.jp/~okkun/dtm/sc_kai/index.html)
-* [http://www.uyouyo.com/special/soundcrd/sc88.htm[](http://web.archive.org/web/20110829070958/http://www.uyouyo.com/special/soundcrd/sc88.htm)
+* [http://www.ne.jp/asahi/fa/efu/sc88p/sc88p.html archive] (http://web.archive.org/web/20090206030813/http://www.ne.jp/asahi/fa/efu/sc88p/sc88p.html)
+* [http://www.yk.rim.or.jp/~okkun/dtm/sc_kai/index.html archive](http://web.archive.org/web/20081012131906/http://www.yk.rim.or.jp/~okkun/dtm/sc_kai/index.html)
+* [http://www.uyouyo.com/special/soundcrd/sc88.htm archive](http://web.archive.org/web/20110829070958/http://www.uyouyo.com/special/soundcrd/sc88.htm)
 * http://www3.big.or.jp/~fujikko/sc88vl/index.html
