@@ -16,8 +16,8 @@ e.g. http://www.esi-audio.com/products/midimate/
 
 ## PCB board for wiring all components together
 * PCB
-* LCD
-* switch/jumper
+* 2 line LCD for display mode and channel
+* switch/jumper for switch GM/XG mode
 * LED
 
 # Reference
