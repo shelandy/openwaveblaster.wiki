@@ -1,4 +1,6 @@
-Welcome to the open waveblaster wiki!
+Welcome to the open waveblaster
+
+this content is the same as wiki page
 
 open design for convert [waveblaster](https://en.wikipedia.org/wiki/Creative_Wave_Blaster) daughter board to external midi 
 
