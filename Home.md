@@ -31,10 +31,50 @@ parts
 * 2* 10uF (C5,6)
 * 2* 1000uF (C1,2)  C1,C2,C5 and C6 must be rated at least 50V.
 
-### use [this circuit](http://www.circuitstoday.com/regulated-dual-power-supply-circuit) 
+### design 2
+use [this circuit](http://www.circuitstoday.com/regulated-dual-power-supply-circuit) 
 extra parts 
 * 4* 1n4007
 
+
+### design 3
+Muffsy Hifi Dual Power Supply
+https://hackaday.io/project/5676-muffsy-hifi-dual-power-supply
+拿LM317 去進一步尋，發現這個single input dual output 的線路，材料也不難，只是他是設計給+/-15 v 而我不懂LM317 要怎樣搭配其他才能弄出好的+/- 12v，先筆記一下
+g 去查了一下TI LM317 的datasheet第10 頁建議的接法跟上面的接法有一點不太一樣，我在猜Muffsy 裏的R1那個10 歐姆小電阻只是來微調，因為其他的都是他的幾十到幾百倍。我把LM317 的datasheet 第10 頁裡的R2/R1 當作Muffsy 裏的R4/R3 ，根據TI 公式對照我需要的=+/-12v 輸出這個ratio 應是8.6 ，然後去 http://jansson.us/resistors.html 找常用的電阻得出R2=43k R1= 3k+2k 或R2=12k R1= 1.5k並20k
+不知道這樣做逆向工程解析有沒有錯？還請客為有經驗的先進指正，對的話我就會走這方向。這樣可以做好多台雙電源出來
+
+VO = VREF (1 + R2 / R1) + (IADJ × R2)
+     1,25 (         240  )   +(50u *  >=20 k)     ~      
+  12=1.25 (1+ ) +(50u * 15k)   
+     8.6
+            (1 +  3k3/300)
+* 1× LM317T Texas Instruments Power Management ICs / Linear Voltage Regulators and LDOs
+* 1× LM337T Texas Instruments Power Management ICs / Linear Voltage Regulators and LDOs
+* 7× 1N4004 Discrete Semiconductors / Diodes and Rectifiers
+* 2× 300 ohm 0.25W metal film resistors, 1% tolerance
+* 3× 3300 ohm 0.25W metal film resistors, 1% tolerance
+* 2× 4.7 ohm 1W resistor
+* 5× 0.1 uF (100 nF) Ceramic disc capacitor
+* 2× 10 uF Electrolytic capacitor, 35 volts or higher
+* 1× 220 uF Electrolytic capacitor, 35 volts or higher
+* 4× 2200 uF Electrolytic capacitor, 35 volts or higher
+* 1× 16VAC wallwart adapter (15 to 18VAC can be used) Single AC, 15-18V, with 2.1 mm female connector. See the project details for sources
+* 1× 2.1 mm male power connector
+* 1× DG301 - 2 positions Screw terminal
+* 1× DG301 - 3 positions Screw terminal
+
+
+### design 4
+[Wall Wart Power Supply (+/-9V to +/-15V)](http://www.musicfromouterspace.com/analogsynth_new/WALLWARTSUPPLY/WALLWARTSUPPLY.php)
+
+* 1*	LM7812  						U1  
+* 1*  	LM7912 Voltage Regulator  	   U2  
+* 2*  	2.4K Resistor 1/4 Watt 5%   	R1, R2  
+* 6*  	1N4004 General Purpose Rectifier  CR1~CR6  
+* 6*  	3300uF Capacitor Electrolytic  	  C1, C2, C3, C6, C7, C8  
+* 4*  	1uF Tantalum Electro (35V)  	  C4, C5, C9, C10  
+* 1*  	12 VAC Output Wall Wart  	12VAC Output  
 # Reference
 
 ## general 
