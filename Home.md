@@ -10,11 +10,6 @@ open design for convert [waveblaster](https://en.wikipedia.org/wiki/Creative_Wav
 * Yamaha DB60XG (or NEC)
 * Korg (or Topwave 32)
 
-## Power supply 
-5v
-+-12V 
-3.7~4.2v (18650) *3 =11.1~12.6V
-
 ### USB to MIDI adapter
 e.g. http://www.esi-audio.com/products/midimate/
 
@@ -24,6 +19,22 @@ e.g. http://www.esi-audio.com/products/midimate/
 * switch/jumper for switch GM/XG mode
 * LED
 
+# Power supply design
+## 5v: I recycle a AC -> 5V DC wall charger
+## +/-12V: 
+### design 1 I recycle a old Epson Printer Powe Supply [PA6509](https://goo.gl/photos/XxPtHDL55Mse3U8P7) which has 3 pins, the offset of voltage from the highest to the middle and the middle to lowest is around 16.6 ~ 17v
+parts  
+* 1* 7812
+* 1* 7912
+* 1* 500mA fuse
+* 4* 0.01uF
+* 2* 10uF (C5,6)
+* 2* 1000uF (C1,2)  C1,C2,C5 and C6 must be rated at least 50V.
+
+### use [this circuit](http://www.circuitstoday.com/regulated-dual-power-supply-circuit) 
+extra parts 
+* 4* 1n4007
+
 # Reference
 
 ## general 
@@ -31,6 +42,8 @@ e.g. http://www.esi-audio.com/products/midimate/
 * https://www.pjrc.com/teensy/td_libs_MIDI.html
 
 ## power supply
+* [12 Volt Dual Power Supply circuit](http://www.circuitdiagramworld.com/power_supply_circuit_diagram/12_Volt_Dual_Power_Supply_circuit_12579.html)
+* http://www.circuitstoday.com/regulated-dual-power-supply-circuit
 
 ## waveblaster pin out
 * spdif out
