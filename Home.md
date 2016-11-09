@@ -1,7 +1,6 @@
-Welcome to the open waveblaster
+Welcome to the open waveblaster wiki page
 
-this content is the same as wiki page
-
+[中文版請看此](./Home.zhTW)
 open design for convert [waveblaster](https://en.wikipedia.org/wiki/Creative_Wave_Blaster) daughter board to external midi 
 
 # Hardware Requirement
@@ -21,8 +20,11 @@ e.g. http://www.esi-audio.com/products/midimate/
 
 # Power supply design
 ## 5v: I recycle a AC -> 5V DC wall charger
-## +/-12V: 
-### design 1 I recycle a old Epson Printer Powe Supply [PA6509](https://goo.gl/photos/XxPtHDL55Mse3U8P7) which has 3 pins, the offset of voltage from the highest to the middle and the middle to lowest is around 16.6 ~ 17v
+## +/-12V
+most 7812/LM317 support 1.0A output, but fairchild's LM317 supports 1.5A output: 
+
+### design 1:
+ I recycle a old Epson Printer Powe Supply [PA6509](https://goo.gl/photos/XxPtHDL55Mse3U8P7) which has 3 pins, the offset of voltage from the highest to the middle and the middle to lowest is around 16.6 ~ 17v
 parts  
 * 1* 7812
 * 1* 7912
@@ -31,24 +33,18 @@ parts
 * 2* 10uF (C5,6)
 * 2* 1000uF (C1,2)  C1,C2,C5 and C6 must be rated at least 50V.
 
-### design 2
+### design 2:
 use [this circuit](http://www.circuitstoday.com/regulated-dual-power-supply-circuit) 
 extra parts 
 * 4* 1n4007
 
+### design 3 single input dual output
+[Muffsy Hifi Dual Power Supply](https://hackaday.io/project/5676-muffsy-hifi-dual-power-supply)
+This is for +/-15 v  TI LM317  datasheet page 10 I guess Muffsy's '10 Ohm R1 is just for fine tune，because the othwer are tenth or hioundreds of itI substitute R2/R1 in LM317 datasheet page 10  as  R4/R3 in Muffsy，acooding to the formula VO = VREF (1 + R2 / R1) + (IADJ × R2),
+ the +/-12v output I need,ratio should be 8.6 ，then goes to  http://jansson.us/resistors.html find common resiter cobination to get the result R2=43k R1= 3k+2k  or R2=12k R1= 1.5kparallel 20k
 
-### design 3
-Muffsy Hifi Dual Power Supply
-https://hackaday.io/project/5676-muffsy-hifi-dual-power-supply
-拿LM317 去進一步尋，發現這個single input dual output 的線路，材料也不難，只是他是設計給+/-15 v 而我不懂LM317 要怎樣搭配其他才能弄出好的+/- 12v，先筆記一下
-g 去查了一下TI LM317 的datasheet第10 頁建議的接法跟上面的接法有一點不太一樣，我在猜Muffsy 裏的R1那個10 歐姆小電阻只是來微調，因為其他的都是他的幾十到幾百倍。我把LM317 的datasheet 第10 頁裡的R2/R1 當作Muffsy 裏的R4/R3 ，根據TI 公式對照我需要的=+/-12v 輸出這個ratio 應是8.6 ，然後去 http://jansson.us/resistors.html 找常用的電阻得出R2=43k R1= 3k+2k 或R2=12k R1= 1.5k並20k
-不知道這樣做逆向工程解析有沒有錯？還請客為有經驗的先進指正，對的話我就會走這方向。這樣可以做好多台雙電源出來
-
-VO = VREF (1 + R2 / R1) + (IADJ × R2)
      1,25 (         240  )   +(50u *  >=20 k)     ~      
   12=1.25 (1+ ) +(50u * 15k)   
-     8.6
-            (1 +  3k3/300)
 * 1× LM317T Texas Instruments Power Management ICs / Linear Voltage Regulators and LDOs
 * 1× LM337T Texas Instruments Power Management ICs / Linear Voltage Regulators and LDOs
 * 7× 1N4004 Discrete Semiconductors / Diodes and Rectifiers
